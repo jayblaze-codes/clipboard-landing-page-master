@@ -1,0 +1,133 @@
+body {
+    font-size: 18px;
+    font-family: "Bai Jamjuree", sans-serif;
+    margin: 0;
+}
+
+.logo {
+    text-align: center;
+    background-image: url("../images/bg-header-desktop.png");
+    height: 150px;
+}
+
+.logo-image {
+    height: 75px;
+    margin-top: 50px;
+}
+
+.computer-image {
+    height: 525px;
+    margin-left: -30px;
+}
+
+.devices-image {
+    height: 500px;
+}
+
+.header {
+    text-align: center;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+p{
+    color: hsl(201, 11%, 66%);
+    line-height: 1.5;
+}
+
+button {
+    height: 40px;
+    border-radius: 20px;
+    color: white;
+    border: 2px solid;
+    margin: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.btn-ios {
+    background-color: hsl(171, 66%, 44%);
+}
+
+.btn-mac {
+    background-color: hsl(233, 100%, 69%);
+}
+
+.track-snippets {
+    text-align: center;
+    margin-top: 75px;
+}
+
+.features {
+    display: flex;
+    margin-top: 70px;
+}
+
+.features-content {
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.access-clipboard {
+    text-align: center;
+    margin-top: 100px;
+}
+.workflow {
+    text-align: center;
+    margin-top: 75px;
+}
+
+.workflow-tools {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    margin-top: 75px;
+}
+
+.logo-companies {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 100px;
+}
+
+.os-download {
+    text-align: center;
+    margin-top: 100px;
+}
+
+footer {
+    display: flex;
+    height: 100px;
+    background-color: hsl(201, 11%, 66%);
+    margin-top: 100px;
+    color: hsl(210, 10%, 33%);
+}
+
+.footer-logo {
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 100px;
+    margin-right: 75px;
+}
+
+li {
+    font-size: 15px;
+    list-style: none;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.social-icons {
+    display: flex;
+    height: 20px;
+    margin-left: 600px;
+    margin-top: 45px;
+}
+
